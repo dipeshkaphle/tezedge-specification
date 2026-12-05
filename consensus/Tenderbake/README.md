@@ -47,3 +47,8 @@ At any point in the execution of the state machine, it is possible for a correct
 The spec's properties can be found [here](./Tenderbake.tla#L1006). To verify these properties using TLC,
 1. Clone the repo
 2. From the Tenderbake directory (/consensus/Tenderbake), do `tlc MC_safety.tla`
+
+## Counterexamples
+
+See [counterexamples/](./counterexamples/) for two issues found with TLC: a violation of `Validity`,
+and the validity check for Preendorsements messages.
